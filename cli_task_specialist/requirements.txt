@@ -1,0 +1,13 @@
+# CLI Task Specialist Dependencies
+# Phase 1: Core execution engine
+
+pexpect>=4.8.0
+
+# Phase 2: Docker integration (optional)
+# docker>=6.0.0
+
+# Phase 3: Testing
+# pytest>=7.0.0
+
+# Python requirement
+python>=3.10
